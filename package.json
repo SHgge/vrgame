@@ -14,7 +14,7 @@
 		"webpack-dev-server": "5.1.0"
 	},
 	"scripts": {
-		"build": "webpack",
+		"build": "webpack --mode production",
 		"dev": "webpack serve",
 		"format": "prettier --write ./src/**/*"
 	},
